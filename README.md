@@ -1,3 +1,16 @@
+# Slot Anticipation Challenge
+
+Technical challenge provided by InnoGames.
+
+Implemented by me:
+- slotCadence
+- handleCadences
+
+Focus:
+- anticipation logic
+- cadence calculation
+- slot machine gameplay rules
+
 # Ino Games - Technical Assessment
 
 > **⚠️ IMPORTANT NOTICE - NO FORKING ALLOWED**
